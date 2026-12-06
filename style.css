@@ -1,0 +1,114 @@
+/* Rolagem suave ao clicar nos links do menu de navegação */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Estilo geral da página */
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(to right, #ece9e6, #ece9e6);
+}
+
+/* Cor de fundo da barra de navegação */
+.navbar-custom {
+    background-color: #333333;
+}
+
+.navbar-custom .nav-link {
+    transition: all 0.3s ease;
+    border-radius: 8px;
+    padding: 0.5rem 0.9rem;
+}
+
+.navbar-custom .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.185);
+}
+
+/* Foto de perfil na seção Sobre */
+.foto-perfil {
+    width: 220px;
+    height: 220px;
+    max-width: 100%;
+    object-fit: cover;
+    margin-bottom: 0.75rem;
+    border: 4px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Card principal da seção Sobre */
+.hero-section .card {
+    max-width: 850px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Estilo dos cards dentro do container principal */
+.container .card {
+    border-radius: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.5);
+    border-right: 1px solid rgba(255, 255, 255, 0.5);
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* Imagens dos cards de projetos */
+.card-projeto .projeto-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+/* Caixa exibida automaticamente quando o print do projeto ainda não foi adicionado */
+.placeholder-imagem {
+    height: 200px;
+    background-color: #dee2e6;
+    color: #495057;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1rem;
+    font-weight: 500;
+}
+
+/* Área recolhível (<details>) com a documentação técnica de cada projeto */
+.doc-detalhes summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: #0d6efd;
+    padding: 0.4rem 0;
+}
+
+.doc-detalhes summary:hover {
+    text-decoration: underline;
+}
+
+/* Ícones sociais (GitHub, LinkedIn, E-mail) */
+.social-icon {
+    font-size: 2rem;
+    color: #343a40;
+    margin: 0 0.75rem;
+    transition: color 0.3s ease, transform 0.3s ease;
+    display: inline-block;
+}
+
+.social-icon:hover {
+    color: #0d6efd;
+    transform: translateY(-3px);
+}
+
+footer .social-icon {
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+footer .social-icon:hover {
+    color: #0d6efd;
+}

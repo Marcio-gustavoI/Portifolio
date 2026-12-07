@@ -38,7 +38,16 @@ const projetos = [
             solucao: "Sistema web com dashboard de indicadores (rentabilidade, custo, margem e valor dos fretes), telas de Motoristas, Registros, Viagens e Ranking, e importação de dados de manifesto ou veículos.",
             metodologia: "Scrum em equipe (OmniDevs) no projeto integrador do 3º semestre da FATEC, com sprints. Atuei como Product Owner: refinei as User Stories, organizei e priorizei o backlog e alinhei os requisitos com a NeweLog.",
             desafios: "Requisitos pouco claros no início e regras de negócio complexas para refinar com o cliente, como a importação de dados de manifesto e veículos e o cálculo de custos, fretes e rentabilidade, mantendo as entregas viáveis dentro das sprints.",
-            resultados: "Plataforma entregue ao final das sprints do 3º semestre, com dashboard de rentabilidade, fretes e custos, telas de Motoristas, Registros, Viagens e Ranking e importação de dados de manifesto ou veículos."
+            resultados: "Plataforma entregue ao final das sprints do 3º semestre, com dashboard de rentabilidade, fretes e custos, telas de Motoristas, Registros, Viagens e Ranking e importação de dados de manifesto ou veículos.",
+            hardSkills: [
+                { nome: "Scrum e gestão de backlog", texto: "Refinamento de User Stories, priorização do backlog e alinhamento de requisitos com a NeweLog." },
+                { nome: "Java e Spring Boot", texto: "Tecnologias do back-end da plataforma, com as regras de fretes, custos e rentabilidade." },
+                { nome: "React e TypeScript", texto: "Tecnologias do front-end, com dashboard, Motoristas, Registros, Viagens e Ranking." }
+            ],
+            softSkills: [
+                { nome: "Comunicação com o cliente", texto: "No início do projeto, os requisitos estavam pouco claros. Como Product Owner, conversei com a NeweLog para esclarecer as regras de importação de manifesto e veículos e de cálculo de custos, fretes e rentabilidade, e transformei isso em User Stories para a equipe." },
+                { nome: "Organização", texto: "Com regras de negócio complexas e sprints curtas, priorizei o backlog para manter as entregas viáveis dentro de cada sprint." }
+            ]
         }
     },
     {
@@ -55,7 +64,16 @@ const projetos = [
             solucao: "Sistema web que centraliza o cadastro de normas e oferece busca avançada por status e órgão emissor. Atuei como Product Owner e também no back-end (rotas em Node.js e schema do banco com Prisma).",
             metodologia: "Scrum em equipe (OmniDevs), com sprints e backlog. Meu papel foi Product Owner: refinar requisitos com a Akaer e priorizar o backlog.",
             desafios: "Na Sprint 2, integrar o banco com o Prisma e organizar o versionamento no Git. Fiz alinhamentos rápidos com a equipe para redistribuir as tarefas.",
-            resultados: "Plataforma entregue ao final das sprints do 2º semestre para a Akaer, com listagem e busca de normas, controle de revisões (normas ativas e obsoletas) e gerenciamento de usuários e solicitações."
+            resultados: "Plataforma entregue ao final das sprints do 2º semestre para a Akaer, com listagem e busca de normas, controle de revisões (normas ativas e obsoletas) e gerenciamento de usuários e solicitações.",
+            hardSkills: [
+                { nome: "TypeScript e Node.js", texto: "Configuração e integração das rotas do back-end (autonomia)." },
+                { nome: "Prisma ORM e MySQL", texto: "Validação do schema do banco na Sprint 2, para garantir o funcionamento da busca e do filtro de normas (com ajuda da equipe)." },
+                { nome: "React e Git", texto: "Trabalho com a interface da plataforma e versionamento do código em equipe (com ajuda da equipe)." }
+            ],
+            softSkills: [
+                { nome: "Comunicação efetiva", texto: "Na Sprint 2, surgiram dificuldades no fluxo de versionamento e na integração do banco com o Prisma. Organizei alinhamentos rápidos com os desenvolvedores para redistribuir as tarefas de back-end sem sobrecarregar ninguém." },
+                { nome: "Gestão de requisitos", texto: "Como Product Owner, refinei os requisitos com a Akaer e organizei o backlog da equipe OmniDevs." }
+            ]
         }
     },
     {
@@ -72,7 +90,17 @@ const projetos = [
             solucao: "Sistema web que apresenta os dados em gráficos (população por região, taxa de crescimento e pirâmides etárias de 2010 e 2022). Fui responsável pelo design no Figma, pelo front-end e pela migração para Flask.",
             metodologia: "Trabalho em equipe na disciplina da FATEC, seguindo os requisitos do professor Fernando Masanori Ashikaga, com protótipo no Figma antes da codificação.",
             desafios: "A estrutura estática dificultava atualizar os dados. Migrei o projeto para Flask, reorganizando pastas e rotas.",
-            resultados: "Aplicação publicada online, permitindo explorar os dados do censo de forma visual."
+            resultados: "Aplicação publicada online, permitindo explorar os dados do censo de forma visual.",
+            hardSkills: [
+                { nome: "Figma", texto: "Design visual e protótipos das telas antes da codificação." },
+                { nome: "HTML5, CSS3, Bootstrap e Tailwind", texto: "Codificação do front-end das telas." },
+                { nome: "Python e Flask", texto: "Migração do site estático para Flask, com reestruturação de pastas e rotas." },
+                { nome: "JavaScript e Git", texto: "Interações da página e versionamento do código." }
+            ],
+            softSkills: [
+                { nome: "Resolução de problemas", texto: "Percebi que a estrutura estática dificultava a atualização dos dados do censo. Analisei as opções e tomei a iniciativa de migrar o projeto para Flask." },
+                { nome: "Trabalho em equipe", texto: "O projeto foi feito em equipe, na disciplina da FATEC, seguindo os requisitos definidos pelo professor, com o protótipo no Figma pronto antes da codificação." }
+            ]
         }
     },
     {
@@ -89,7 +117,16 @@ const projetos = [
             solucao: "Site informativo e responsivo sobre urbanismo e desigualdade social, feito por mim com HTML, CSS e Bootstrap, com leitura fácil em celular e computador.",
             metodologia: "Desenvolvimento individual por etapas: estrutura, estilo, responsividade e publicação, com versionamento no Git.",
             desafios: "Manter o layout organizado e legível em diferentes tamanhos de tela, trabalhando sozinho.",
-            resultados: "Site publicado e acessível online na Vercel."
+            resultados: "Site publicado e acessível online na Vercel.",
+            hardSkills: [
+                { nome: "HTML5 e CSS3", texto: "Estrutura e estilo das páginas (autonomia)." },
+                { nome: "Bootstrap", texto: "Layout responsivo para celular e computador (autonomia)." },
+                { nome: "JavaScript, Git e Vercel", texto: "Interações da página, versionamento e publicação online." }
+            ],
+            softSkills: [
+                { nome: "Aprendizado contínuo", texto: "Busquei desenvolver minhas competências em front-end criando, de forma totalmente autônoma, uma interface responsiva, organizada e fluida." },
+                { nome: "Organização", texto: "Por ser um projeto individual, dividi o trabalho em etapas: estrutura, estilo, responsividade e publicação." }
+            ]
         }
     },
     {
@@ -105,7 +142,16 @@ const projetos = [
             solucao: "MVP em Node.js e TypeScript que controla o acesso dos colaboradores por perfil (RBAC). Programei a autenticação, a autorização e a validação de credenciais pelo terminal.",
             metodologia: "Desenvolvimento individual de um MVP, entregue na Avaliação Individual 1.",
             desafios: "Montar a hierarquia de permissões sem banco de dados, usando objetos em memória, de forma leve e direta.",
-            resultados: "MVP funcional entregue na Avaliação Individual 1, com login pelo terminal e restrição de acesso por perfil."
+            resultados: "MVP funcional entregue na Avaliação Individual 1, com login pelo terminal e restrição de acesso por perfil.",
+            hardSkills: [
+                { nome: "TypeScript e Node.js", texto: "Lógica de autenticação, autorização e validação de credenciais pelo terminal (autonomia)." },
+                { nome: "Controle de acesso (RBAC)", texto: "Hierarquia de permissões por perfil, feita com objetos em memória, sem banco de dados." },
+                { nome: "Git", texto: "Versionamento do MVP (autonomia)." }
+            ],
+            softSkills: [
+                { nome: "Pensamento crítico", texto: "Precisei estruturar a hierarquia de permissões sem usar um banco de dados complexo. Analisei os cenários de uso e projetei uma lógica baseada em objetos em memória, leve e direta, que atendeu aos requisitos da Avaliação Individual 1." },
+                { nome: "Autonomia", texto: "Projeto individual: programei sozinho as rotas de acesso, os perfis de usuário e a validação de credenciais." }
+            ]
         }
     }
 ];
@@ -140,6 +186,14 @@ function renderizarProjetos() {
             : "";
 
         const doc = projeto.documentacao;
+
+        const itensHardSkills = doc.hardSkills
+            .map((skill) => `<li><strong>${skill.nome}:</strong> ${skill.texto}</li>`)
+            .join("");
+
+        const itensSoftSkills = doc.softSkills
+            .map((skill) => `<li><strong>${skill.nome}:</strong> ${skill.texto}</li>`)
+            .join("");
 
         const blocoImagem = projeto.imagem
             ? `<img
@@ -176,7 +230,11 @@ function renderizarProjetos() {
                                 <p class="mb-2"><strong>Solução desenvolvida:</strong> ${doc.solucao}</p>
                                 <p class="mb-2"><strong>Metodologia aplicada:</strong> ${doc.metodologia}</p>
                                 <p class="mb-2"><strong>Desafios técnicos:</strong> ${doc.desafios}</p>
-                                <p class="mb-0"><strong>Resultados obtidos:</strong> ${doc.resultados}</p>
+                                <p class="mb-2"><strong>Resultados obtidos:</strong> ${doc.resultados}</p>
+                                <p class="mb-1 fw-semibold">Hard skills aplicadas</p>
+                                <ul class="mb-2 ps-3">${itensHardSkills}</ul>
+                                <p class="mb-1 fw-semibold">Soft skills desenvolvidas</p>
+                                <ul class="mb-0 ps-3">${itensSoftSkills}</ul>
                             </div>
                         </details>
 
